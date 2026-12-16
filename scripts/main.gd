@@ -3,7 +3,7 @@ extends Node2D
 const icicles_scene = preload("res://scenes/icicles.tscn")
 #loading the icicle scene so we can make copies of it
 
-const SPACING = 450.0
+const SPACING = 600.0
 #how far apart each icicle is
 
 const SPAWN_AHEAD = 1500.0

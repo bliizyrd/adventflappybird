@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bfnwe8ac4wg1n"]
 
 [ext_resource type="Script" uid="uid://8bet8t3avd4j" path="res://scripts/icicles.gd" id="1_nj241"]
-[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="2_kdpey"]
+[ext_resource type="Texture2D" uid="uid://cd1wgrbxd53ue" path="res://assets/adventgodoticicle.png" id="2_nj241"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dhhpc"]
 size = Vector2(64, 400)
@@ -16,8 +16,9 @@ script = ExtResource("1_nj241")
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="topicicle" unique_id=559131532]
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("2_kdpey")
+position = Vector2(0.50000095, -3.5000057)
+scale = Vector2(1.015625, 0.9775)
+texture = ExtResource("2_nj241")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="topicicle" unique_id=1757790206]
 shape = SubResource("RectangleShape2D_dhhpc")
@@ -26,9 +27,9 @@ shape = SubResource("RectangleShape2D_dhhpc")
 position = Vector2(0, 618)
 
 [node name="Sprite2D" type="Sprite2D" parent="bottomicicle" unique_id=568841900]
-position = Vector2(0, -310)
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("2_kdpey")
+position = Vector2(0.5000013, -313.00003)
+scale = Vector2(1.203125, 0.99000007)
+texture = ExtResource("2_nj241")
 flip_v = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="bottomicicle" unique_id=659369761]

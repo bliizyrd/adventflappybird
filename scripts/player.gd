@@ -3,7 +3,7 @@ extends CharacterBody2D
 signal died
 # signals to other nodes that santa died :(
 
-const SPEED = 250.0
+const SPEED = 300.0
 # how fast flapboy flies forward. can be changed.
 const GRAVITY = 1500.0
 # how strong gravity pulls flapboy down
