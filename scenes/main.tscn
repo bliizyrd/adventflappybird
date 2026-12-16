@@ -1,0 +1,44 @@
+[gd_scene format=4 uid="uid://ryuavkflprb0"]
+
+[ext_resource type="Script" uid="uid://01ta5u7ba7pk" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://c25nkrrdokwmg" path="res://scenes/player.tscn" id="2_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="3_sugp2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jyhfs"]
+texture = ExtResource("3_sugp2")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_sugp2"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_jyhfs")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sugp2"]
+size = Vector2(3000, 64)
+
+[node name="main" type="Node2D" unique_id=1617810923]
+script = ExtResource("1_o5qli")
+
+[node name="backgroundrepeat" type="Parallax2D" parent="." unique_id=741089632]
+repeat_size = Vector2(1152, 0)
+repeat_times = 3
+
+[node name="backgroundtiles" type="TileMapLayer" parent="backgroundrepeat" unique_id=355874494]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAABAAAAAAAAAAEAAAAAAAEAAAABAAEAAAABAAEAAAAAAAkAAAABAAEAAAABAAkAAAABAAEAAAACAAkAAAABAAEAAAADAAkAAAABAAEAAAAEAAkAAAABAAEAAAAFAAkAAAABAAEAAAAGAAkAAAABAAEAAAAHAAkAAAABAAEAAAAIAAkAAAABAAEAAAAJAAkAAAABAAEAAAAKAAkAAAABAAEAAAALAAkAAAABAAEAAAAMAAkAAAABAAEAAAANAAkAAAABAAEAAAANAAAAAAABAAEAAAAMAAAAAAABAAEAAAALAAAAAAABAAEAAAAKAAAAAAABAAEAAAAJAAAAAAABAAEAAAAIAAAAAAABAAEAAAAHAAAAAAABAAEAAAAGAAAAAAABAAEAAAAFAAAAAAABAAEAAAAEAAAAAAABAAEAAAADAAAAAAABAAEAAAACAAAAAAABAAEAAAD//wkAAAABAAAAAAD+/wkAAAABAAAAAAD9/wkAAAABAAAAAAD8/wkAAAABAAAAAAD//wAAAAABAAAAAAD+/wAAAAABAAAAAAD9/wAAAAABAAAAAAD8/wAAAAABAAAAAAA=")
+tile_set = SubResource("TileSet_sugp2")
+
+[node name="playerscene" parent="." unique_id=1515432707 instance=ExtResource("2_0wfyh")]
+position = Vector2(0, 320)
+
+[node name="borders" type="StaticBody2D" parent="." unique_id=454532510]
+
+[node name="ceiling" type="CollisionShape2D" parent="borders" unique_id=52175124]
+position = Vector2(0, 32)
+shape = SubResource("RectangleShape2D_sugp2")
+
+[node name="floor" type="CollisionShape2D" parent="borders" unique_id=132044220]
+position = Vector2(0, 608)
+shape = SubResource("RectangleShape2D_sugp2")
