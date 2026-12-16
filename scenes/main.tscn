@@ -32,6 +32,7 @@ tile_set = SubResource("TileSet_sugp2")
 
 [node name="playerscene" parent="." unique_id=1515432707 instance=ExtResource("2_0wfyh")]
 position = Vector2(0, 320)
+scale = Vector2(0.5, 0.5)
 
 [node name="borders" type="StaticBody2D" parent="." unique_id=454532510]
 
