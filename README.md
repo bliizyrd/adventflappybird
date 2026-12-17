@@ -4,7 +4,7 @@ Help JollyBoy fly through the icicles!
 
 **Play it here:** https://bliizyrd.itch.io/jollyflappyboy
 
-![screenshot]()
+![screenshot](screenshotingame.png)
 
 ## How To Play
 - Press Space, click, or tap to flap
