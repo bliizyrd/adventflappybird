@@ -3,8 +3,6 @@ extends CharacterBody2D
 signal died
 # signals to other nodes that santa died :(
 
-const SPEED = 300.0
-# how fast flapboy flies forward. can be changed.
 const GRAVITY = 1500.0
 # how strong gravity pulls flapboy down
 const FLAP_STRENGTH = -500.0
@@ -13,6 +11,7 @@ const FLAP_STRENGTH = -500.0
 var started = false
 # we wait till theres input so player is ready
 var alive = true
+var speed = 250.0
 
 func _physics_process(delta: float) -> void:
 	if not alive:
@@ -25,7 +24,7 @@ func _physics_process(delta: float) -> void:
 	if not started:
 		return
 	
-	velocity.x = SPEED
+	velocity.x = speed
 	velocity.y += GRAVITY * delta # gravity adds to downward speed every frame with delta
 	move_and_slide()
 	
